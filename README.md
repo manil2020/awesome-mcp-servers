@@ -123,6 +123,7 @@ Maintained by the MCP core team at [modelcontextprotocol/servers](https://github
 
 | Server | Description |
 |---|---|
+| [Dash](https://github.com/dash-pup/dash-mcp) | Connect AI clients to Dash workspace tools, skills, scheduled tasks, and connected apps. |
 | [Notion](https://github.com/makenotion/notion-mcp-server) | Official Notion MCP — pages, DBs, blocks. |
 | [Linear](https://linear.app/docs/mcp) | Official Linear MCP for issues and projects. |
 | [Jira](https://github.com/sooperset/mcp-atlassian) | Atlassian MCP — Jira + Confluence. |
