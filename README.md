@@ -166,6 +166,7 @@ Maintained by the MCP core team at [modelcontextprotocol/servers](https://github
 | [Wikipedia](https://github.com/rudra-ravi/wikipedia-mcp) | Query Wikipedia articles. |
 | [arXiv](https://github.com/blazickjp/arxiv-mcp-server) | Search academic papers. |
 | [Firecrawl](https://github.com/mendableai/firecrawl-mcp-server) | Scrape and crawl any website. |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) | Zero-auth Remote MCP server for 8-language medical search, knowledge graph, and 37 calculators. |
 
 ---
 
