@@ -205,6 +205,7 @@ Maintained by the MCP core team at [modelcontextprotocol/servers](https://github
 | [OpenAI](https://github.com/pierrebrunelle/mcp-server-openai) | Query OpenAI models directly. |
 | [Ollama](https://github.com/rawveg/ollama-mcp) | Local LLMs via Ollama. |
 | [Pinecone](https://github.com/sirmews/mcp-pinecone) | Vector database queries. |
+| [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) | No-signup private AI discovery: uncensored and abliterated model routes. |
 | [Weaviate](https://github.com/weaviate/mcp-server-weaviate) | Vector database with hybrid search. |
 | [Qdrant](https://github.com/qdrant/mcp-server-qdrant) | Semantic memory in Qdrant. |
 | [Chroma](https://github.com/chroma-core/chroma-mcp) | Chroma vector DB integration. |
