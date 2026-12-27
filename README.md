@@ -219,6 +219,7 @@ Maintained by the MCP core team at [modelcontextprotocol/servers](https://github
 | [HubSpot](https://github.com/HubSpot/mcp-server-hubspot) | Official HubSpot MCP for contacts, deals, tickets. |
 | [Salesforce](https://github.com/kablewy/salesforce-mcp-server) | CRM object queries and updates. |
 | [Intercom](https://github.com/raoulbia-ai/mcp-server-for-intercom) | Customer conversations and users. |
+| [Leadsets](https://github.com/leadsets/leadsets-mcp) | B2B people and company search, enrichment and work email verification for AI agents. |
 | [Zendesk](https://github.com/reminia/zendesk-mcp-server) | Tickets and customer support. |
 | [Shopify](https://github.com/Shopify/dev-mcp) | Official Shopify Dev MCP. |
 | [Stripe](https://github.com/stripe/agent-toolkit) | Payments, customers, invoices. |
