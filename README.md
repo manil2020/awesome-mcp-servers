@@ -260,6 +260,7 @@ Maintained by the MCP core team at [modelcontextprotocol/servers](https://github
 | [Twitter/X](https://github.com/EnesCinr/twitter-mcp) | Read and post tweets. |
 | [Bluesky](https://github.com/berrydev-ai/bsky-social-mcp) | AT Protocol integration. |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Local video composition and editing via MCP and editable plan.json timelines. |
+| [Sofia MCP](https://github.com/badjilounes/sofia-mcp) | Schedule posts with selected media and read their performance metrics. |
 | [Unsplash](https://github.com/hellokaton/unsplash-mcp-server) | Free stock photo search. |
 
 ---
