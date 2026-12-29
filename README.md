@@ -270,6 +270,7 @@ Maintained by the MCP core team at [modelcontextprotocol/servers](https://github
 |---|---|
 | [Datadog](https://github.com/GeLi2001/datadog-mcp-server) | Metrics, logs, monitors. |
 | [Grafana](https://github.com/grafana/mcp-grafana) | Dashboards and data sources. |
+| [NeoMundi Measurement](https://github.com/neomundi-io/neomundi-measurement-mcp) | Measure model responses and inspect available signals and their provenance via MCP. |
 | [Prometheus](https://github.com/pab1it0/prometheus-mcp-server) | PromQL queries. |
 | [Sentry](https://github.com/getsentry/sentry-mcp) | Error tracking. |
 | [Honeycomb](https://github.com/honeycombio/honeycomb-mcp) | Observability queries. |
