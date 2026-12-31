@@ -116,6 +116,7 @@ Maintained by the MCP core team at [modelcontextprotocol/servers](https://github
 | [Grafana](https://github.com/grafana/mcp-grafana) | Official Grafana MCP for dashboards and datasources. |
 | [Jenkins](https://github.com/lanbaoshen/jenkins-mcp) | Trigger and monitor Jenkins builds. |
 | [GitHub Actions](https://github.com/ko1ynnky/github-actions-mcp-server) | Manage and inspect workflow runs. |
+| [Zipline](https://zipline.fast/docs/mcp) | Read logs, rerun jobs and check costs of GitHub Actions runs on Zipline runners. |
 
 ---
 
