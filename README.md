@@ -53,6 +53,7 @@ Maintained by the MCP core team at [modelcontextprotocol/servers](https://github
 
 | Server | Description |
 |---|---|
+| [AgentFirmware](https://github.com/SweetKenneth/agentfirmware-mcp) | One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run. |
 | [GitHub](https://github.com/github/github-mcp-server) | Official GitHub MCP — repos, issues, PRs, actions, code search. |
 | [GitLab](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab) | GitLab API integration for project management. |
 | [Sentry](https://github.com/getsentry/sentry-mcp) | Retrieve and analyze issues from Sentry.io. |
