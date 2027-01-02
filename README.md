@@ -216,6 +216,7 @@ Maintained by the MCP core team at [modelcontextprotocol/servers](https://github
 
 | Server | Description |
 |---|---|
+| [Coherta](https://github.com/Coherta/cursor) | Review B2B sales campaigns, lead lists and LinkedIn post engagement via OAuth. |
 | [HubSpot](https://github.com/HubSpot/mcp-server-hubspot) | Official HubSpot MCP for contacts, deals, tickets. |
 | [Salesforce](https://github.com/kablewy/salesforce-mcp-server) | CRM object queries and updates. |
 | [Intercom](https://github.com/raoulbia-ai/mcp-server-for-intercom) | Customer conversations and users. |
